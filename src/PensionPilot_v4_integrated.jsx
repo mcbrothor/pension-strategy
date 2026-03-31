@@ -1077,7 +1077,7 @@ function MonthlyReport({portfolio,vix,strategy}){
     <h3>4. IRP 적합성</h3>
     <p>계좌 유형: <strong>${portfolio.accountType}</strong><br>위험자산 비중: <strong>${holdings.filter(h=>["미국주식","선진국주식","신흥국주식","국내주식","금","원자재","부동산리츠"].includes(h.cls)).reduce((s,h)=>s+h.cur,0).toFixed(1)}%</strong> (IRP 한도 70%)</p>
     <h3>5. 데이터/계산 출처</h3>
-    <p>포트폴리오/비중(JSON): Google Apps Script `Code_v3.gs`의 `doGet()` 결과<br>VIX: 서버리스 `/api/vix` (Stooq 무료 CSV 기반)<br>모멘텀 목표 비중: 서버리스 `/api/momentum` (mode: ${momentumMode || "n/a"} · 갱신: ${momentumUpdatedAt || "n/a"})</p>
+    <p>포트폴리오/비중(JSON): Google Apps Script 'Code_v3.gs'의 'doGet()' 결과<br>VIX: 서버리스 '/api/vix' (Stooq 무료 CSV 기반)<br>모멘텀 목표 비중: 서버리스 '/api/momentum' (mode: ${momentumMode || "n/a"} · 갱신: ${momentumUpdatedAt || "n/a"})</p>
     <h3>6. AI 컨설팅 질의 가이드</h3>
     <p>이 리포트를 ChatGPT · Gemini · Claude에 첨부한 뒤 아래 질문을 입력하세요:</p>
     <ul style="font-size:12px;line-height:2"><li>현재 포트폴리오의 리스크를 분석하고 리밸런싱 우선순위를 알려주세요.</li><li>선택 전략(${s.name}) 대비 편차가 큰 자산부터 조정 금액을 계산해주세요.</li><li>현재 VIX ${vix.toFixed(1)} 수준에서 이 포트폴리오의 적정성을 평가해주세요.</li><li>손절 기준에 근접한 자산이 있다면 대안 자산군을 추천해주세요.</li></ul>
