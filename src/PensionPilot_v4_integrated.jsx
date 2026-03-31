@@ -990,7 +990,7 @@ function SheetSetup({onConnect}){
         <div style={{fontSize:14,fontWeight:500,marginBottom:4}}>Apps Script 배포 URL 입력</div>
         <div style={{fontSize:12,color:"var(--color-text-secondary)",marginBottom:"1rem"}}>구글 시트에 Code_v3.gs를 설치하고 웹앱으로 배포한 후 URL을 입력하세요.</div>
         <div style={{display:"flex",gap:8}}>
-          <input value={url} onChange={e=>setUrl(e.target.value)} placeholder="https://script.google.com/macros/s/.../exec" style={{flex:1,padding:"8px 12px",border:"0.5px solid var(--color-border-secondary)",borderRadius:"var(--border-radius-md)",fontSize:13,background:"var(--color-background-primary)",color:"var(--color-text-primary)",fontFamily:"var(--font-sans)"}}/>
+          <input value={url} onChange={e=>setUrl(e.target.value)} placeholder="https://script.google.com/macros/s/AKfycbzpFgHC1DPlO0aZ187PdSliOmMhz22B_agliH409KjP7t3JWnGHyWLJSFrMe6yqt-1I/exec" style={{flex:1,padding:"8px 12px",border:"0.5px solid var(--color-border-secondary)",borderRadius:"var(--border-radius-md)",fontSize:13,background:"var(--color-background-primary)",color:"var(--color-text-primary)",fontFamily:"var(--font-sans)"}}/>
           <Btn sm onClick={()=>setUrl(normalizeExecUrl(url))}>URL 보정</Btn>
           <Btn primary onClick={connect}>연결</Btn>
         </div>
